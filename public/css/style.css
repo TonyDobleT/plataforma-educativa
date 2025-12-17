@@ -1,0 +1,23 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    padding: 30px;
+}
+
+input {
+    padding: 10px;
+    width: 320px;
+}
+
+button {
+    padding: 10px;
+    cursor: pointer;
+}
+
+.card {
+    background: #fff;
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 6px;
+}
+  
